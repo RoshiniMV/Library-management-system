@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+</head>
+
+<body>
+  <div class="form-wrapper">
+    <form action="/user/signup" method="post">
+      <h2 class="text-center">Sign Up</h2>
+
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" class="form-control" id="name" name="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="batch">Batch:</label>
+        <input type="text" class="form-control" id="batch" name="batch" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" class="form-control" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="pwd">Password:</label>
+        <input type="password" class="form-control" id="pwd" name="password" required>
+      </div>
+
+      <div class="form-group">
+        <label for="role">Role:</label>
+        <select class="form-control" id="role" name="role">
+          <option value="STUDENT">Student</option>
+          <option value="ADMIN">Admin</option>
+          <option value="TEACHER">Teacher</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+    </form>
+  </div>
+</body>
+</html>

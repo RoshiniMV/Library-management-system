@@ -1,0 +1,19 @@
+<div class="row">
+  {{#each books}}
+  <div class="col col-sm-3 book-item">
+    <form method="post" action="/book/purchase/{{ this._id }}">
+      <div class="book-body">
+        <strong>Book Name:</strong> {{this.book_name}} <br>
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Sample Image" style="height: 200px; width: 200px;">
+        <strong>Author:</strong> {{this.author_name}} <br>
+        <strong>ISBN:</strong> {{this.isbn}}<br>
+        <strong>Quantity:</strong> {{this.quantity}} <br>
+        <strong>Price:</strong> ₹{{this.price}} <br>
+      </div>
+      <div class="book-footer">
+        <button type="submit" class="btn btn-info">Purchase</button>
+      </div>
+    </form>
+  </div>
+  {{/each}}
+</div>
